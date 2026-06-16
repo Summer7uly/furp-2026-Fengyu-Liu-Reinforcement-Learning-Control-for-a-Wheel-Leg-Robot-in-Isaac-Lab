@@ -30,19 +30,19 @@
 
 <!-- =================  YOUR ENTRIES BELOW  ================= -->
 
-### Week 1 — YYYY-MM-DD
+### Week 1 — 2026/6/14
 
-**Attended this week's meeting:** Yes / No
+**Attended this week's meeting:** Yes
 
 **Progress this week**
 - Set up repository from the FURP template.
-- _..._
+- Successfully install IsaacLab and run the test
 
 **Challenges & blockers**
-- _..._
+- Unfamiliar with Linux
 
 **Next steps**
-- _..._
+- Follow the instruction
 
 **Hours spent (optional):**
 
